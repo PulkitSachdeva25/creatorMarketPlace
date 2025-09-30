@@ -17,6 +17,7 @@ public class Mainapp {
         //platform = sc.nextLine();
         //System.out.print("Enter the follower Count(you can use k or m suffix): ");
         //followerCount = sc.nextLine();
+        //comment one for testing the git branch 
         Creator c1 = new Creator("Pulkit", "I am a FPS games streamer", "Youtube", "125K");
         c1.displayProfile();
         Marketplace m1 = new Marketplace();
